@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Plants</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="main.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <img src="images/logo.png" alt="サイトロゴ" class="site-logo">
+    </header>
+
+    <main class="container">
+
+        <!-- 時間選択エリア -->
+        <section class="timer-select">
+            <p class="choose">分数を選んでね</p>
+
+            <div class="time-buttons">
+                <button class="btn time-btn" data-min="3">3分</button>
+                <button class="btn time-btn" data-min="5">5分</button>
+                <button class="btn time-btn" data-min="10">10分</button>
+            </div>
+
+            <div class="action-buttons">
+                <button id="startBtn" class="btn main-btn">スタート</button>
+                <button id="stopBtn" class="btn main-btn">ストップ</button>
+                <button id="resetBtn" class="btn main-btn">リセット</button>
+            </div>
+
+            <div class="options">
+                <label><input type="checkbox" id="effectOn"> 効果音 ON</label>
+            </div>
+        </section>
+
+        <!-- ★ カウント表示エリア ここ追加！ -->
+        <p id="timerDisplay" class="timer-display">00:00</p>
+
+
+        <!-- 成長表示エリア -->
+        <section class="display-frame">
+
+            <div class="frame-inner">
+                <img src="images/flower-background.png" class="flower-bg">
+                <img id="plantImage" src="images/flower00.png" class="plant-img">
+            </div>
+
+
+            <p id="statusText" class="status">成長待ちだよ</p>
+        </section>
+
+    </main>
+
+</body>
+</html>
